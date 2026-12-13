@@ -1,4 +1,4 @@
-# Sharma Ji's Viva Board (Team Bluff Busters)
+# Sharma Ji's Viva Board ()
 
 ## Run
 1. Install Node.js 20.6 or newer.
